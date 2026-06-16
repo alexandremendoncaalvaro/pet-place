@@ -41,7 +41,7 @@
     "react-dom": "^19.0.1",
     "tailwind-merge": "^3.5.0",
     "textarea-caret": "^3.1.0",
-    "vite": "^8.0.10"
+    "vite": "^8.0.16"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260503.1",
@@ -54,7 +54,7 @@
     "tailwindcss": "^4.1.14",
     "tsx": "^4.21.0",
     "typescript": "~5.9.3",
-    "vite": "^8.0.10",
+    "vite": "^8.0.16",
     "vitest": "^4.1.5",
     "wrangler": "^4.87.0"
   },
